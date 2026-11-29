@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ChartPulse",
+  "version": "1.0.0",
+  "identifier": "io.chartpulse.desktop",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "ChartPulse",
+        "url": "https://chartpulse.io/?source=desktop",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 380,
+        "minHeight": 600,
+        "center": true,
+        "resizable": true,
+        "maximized": true,
+        "backgroundColor": "#000000"
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi", "dmg", "app"],
+    "publisher": "ChartPulse",
+    "copyright": "© 2026 ChartPulse",
+    "category": "Finance",
+    "shortDescription": "Live AI trading scanners, GEX levels, charts and terminal",
+    "longDescription": "ChartPulse reads 966 markets every minute and shows the few setups worth your attention, with entry, stop and targets already drawn.",
+    "homepage": "https://chartpulse.io",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": { "installMode": "currentUser", "displayLanguageSelector": false },
+      "webviewInstallMode": { "type": "downloadBootstrapper" }
+    },
+    "macOS": { "minimumSystemVersion": "10.15" }
+  }
+}
